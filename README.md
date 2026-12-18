@@ -22,7 +22,10 @@
 
 | Repository | What it is |
 | :--- | :--- |
-| [**c_hashmap**](https://github.com/li-git/c_hashmap) | Fork of [petewarden/c_hashmap](https://github.com/petewarden/c_hashmap) — a simple string hashmap in C |
+| [**pi**](https://github.com/li-git/pi) | Fork of [earendil-works/pi](https://github.com/earendil-works/pi) — AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
+| [**freeswitch**](https://github.com/li-git/freeswitch) | Fork of [signalwire/freeswitch](https://github.com/signalwire/freeswitch) — software-defined telecom stack |
+| [**FFmpeg**](https://github.com/li-git/FFmpeg) | Mirror of FFmpeg — multimedia processing framework |
+| [**lua-resty-ffi-grpc**](https://github.com/li-git/lua-resty-ffi-grpc) | OpenResty gRPC client library based on Rust tonic |
 | [**skynet**](https://github.com/li-git/skynet) | Fork of [cloudwu/skynet](https://github.com/cloudwu/skynet) — a lightweight online game framework |
 
 ### 📫 Connect
